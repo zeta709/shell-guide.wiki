@@ -1,0 +1,6 @@
+- TLDP
+    - [Advanced Bash-Scripting Guide](https://tldp.org/LDP/abs/html/index.html)
+- Greg's wiki
+    - [BashGuide](https://mywiki.wooledge.org/BashGuide)
+    - [BashFAQ](https://mywiki.wooledge.org/BashFAQ)
+    - [BashPitfalls](https://mywiki.wooledge.org/BashPitfalls)
