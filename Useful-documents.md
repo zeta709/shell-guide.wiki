@@ -1,6 +1,9 @@
-- TLDP
+- The Linux Documentation Project (TLDP)
     - [Advanced Bash-Scripting Guide](https://tldp.org/LDP/abs/html/index.html)
 - Greg's wiki
     - [BashGuide](https://mywiki.wooledge.org/BashGuide)
     - [BashFAQ](https://mywiki.wooledge.org/BashFAQ)
     - [BashPitfalls](https://mywiki.wooledge.org/BashPitfalls)
+    - [Bashism](https://mywiki.wooledge.org/Bashism)
+- Grymoire's POSIX Shell Tutorial (https://www.grymoire.com/Unix/Sh.html)
+- https://betterprogramming.pub/24-bashism-to-avoid-for-posix-compliant-shell-scripts-8e7c09e0f49a
