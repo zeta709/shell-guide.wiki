@@ -1,7 +1,7 @@
 # die
 
 ``` sh
-die() { printf '%s\n' "$1"; exit 1; }
+die() { printf '%s\n' "${1-}"; exit 1; }
 ```
 
 ## Rationale
