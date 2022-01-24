@@ -1,5 +1,7 @@
 # echo
 
+The examples below are from [1].
+
 ``` sh
 echo() (
     IFS=" "
