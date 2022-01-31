@@ -13,3 +13,11 @@ while printf '#? ' && read -r ans; do
     esac
 done
 ```
+
+``` sh
+printf 'Some question (y/[n])?\n' && read -r ans
+case $ans in
+    y|Y) ;;
+    *) ;;
+esac
+```
