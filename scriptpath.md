@@ -10,3 +10,7 @@ else
     scriptpath=$(unset CDPATH && cd -- "$(dirname -- "$0")" >/dev/null 2>&1 && pwd -P)
 fi
 ```
+
+1. http://stackoverflow.com/questions/59895
+2. https://stackoverflow.com/questions/9901210
+3. https://stackoverflow.com/questions/29832037
