@@ -18,10 +18,10 @@ The exact function for POSIX is too complex. Refer the answer in https://stackov
 I collected ideas from various answers and modified the original snippets suggested in the Stackoverflow threads.
 
 - `scriptpath`: it shoud be in lower case letters
-- `CDPATH=`: to not use `CDPATH`
+- `CDPATH=`: to not use `CDPATH` [1], [3]
 - `\cd`: to ignore the alias even if `cd` is aliased
 - `2>&1`: not necessary as `$()` does not capture the standard error
-- `>/dev/null`: not necessary as `cd` will not echo. `
+- `>/dev/null`: not necessary as `cd` will not echo. ` [3]
 
 ## Referencees
 
