@@ -20,7 +20,7 @@ I collected ideas from various answers and modified the original snippets sugges
 - `scriptpath`: it shoud be in lower case letters
 - `CDPATH=`: to not use `CDPATH` [1], [3]
 - `\cd`: to ignore the alias even if `cd` is aliased
-- `>/dev/null 2>&1`: not necessary as `$()` does not capture the standard error
+- `>/dev/null 2>&1`: here `2>&1` is not necessary as `$()` does not capture the standard error
 - `>/dev/null`: not necessary as `cd` will not echo when `CDPATH` is empty and "$1" (of cd) is not "-". [3][4]
 
 ## Referencees
