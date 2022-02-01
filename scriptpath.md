@@ -15,7 +15,7 @@ The exact function for POSIX is too complex. Refer the answer in https://stackov
 
 ## Note
 
-I collected ideas from various answers and modified the original snippet suggested in the Stackoverflow threads.
+I collected ideas from various answers and modified the original snippets suggested in the Stackoverflow threads.
 
 - `scriptpath`: it shoud be in lower case letters
 - `CDPATH=`: to not use `CDPATH`
