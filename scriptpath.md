@@ -21,6 +21,7 @@ I collected ideas from various answers and modified the original snippets sugges
 - `CDPATH=`: to not use `CDPATH` [1], [3]
 - `unset CDPATH`: similar to `CDPATH=` but it seems more reliable in some implementations
 - `\cd`: to ignore the alias even if `cd` is aliased
+    - (you may use `unalias -a` to remove all alias definitions)
 - `>/dev/null 2>&1`: here `2>&1` is not necessary as `$()` does not capture the standard error
 - `>/dev/null`: not necessary as `cd` will not echo when `CDPATH` is empty and "$1" (of cd) is not "-". [3][4]
 
