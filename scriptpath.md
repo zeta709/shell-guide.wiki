@@ -22,7 +22,7 @@ I collected ideas from various answers and modified the original snippets sugges
 - `unset CDPATH`: similar to `CDPATH=` but it seems more reliable in some implementations
 - `\cd`(?): to ignore the alias even if `cd` is aliased
     - (you may use `unalias -a` to remove all alias definitions)
-    - but protecting shell script form alias definitions is another issue
+    - but protecting the shell script form alias definitions is another issue
 - `>/dev/null 2>&1`: here `2>&1` is not necessary as `$()` does not capture the standard error
 - `>/dev/null`: not necessary as `cd` will not echo when `CDPATH` is empty and "$1" (of cd) is not "-". [3][4]
 
