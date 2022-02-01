@@ -1,17 +1,29 @@
 ``` sh
 if [ -n "$BASH_VERSION" ]; then
     # http://stackoverflow.com/questions/59895
-    spath="$(unset CDPATH && cd -- "$(dirname "${BASH_SOURCE[0]}")" >/dev/null 2>&1 && pwd -P)"
+    scriptpath="$(CDPATH= \cd -- "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 elif [ -n "$ZSH_VERSION" ]; then
     # https://stackoverflow.com/questions/9901210
-    spath="${${(%):-%x}:A:h}"
+    scriptpath="${${(%):-%x}:A:h}"
 else
     # https://stackoverflow.com/questions/29832037
-    spath=$(unset CDPATH && cd -- "$(dirname -- "$0")" >/dev/null 2>&1 && pwd -P)
+    scriptpath=$(CDPATH= \cd -- "$(dirname -- "$0")" && pwd -P)
 fi
 ```
 
 The exact function for POSIX is too complex. Refer the answer in https://stackoverflow.com/questions/29832037.
+
+## Note
+
+I collected ideas from various answers and modified the original snippet suggested in the Stackoverflow threads.
+
+- `scriptpath`: it shoud be in lower case letters
+- `CDPATH=`: to not use `CDPATH`
+- `\cd`: to ignore the alias even if `cd` is aliased
+- `2>&1`: not necessary as `$()` does not capture the standard error
+- `>/dev/null`: not necessary as `cd` will not echo. `
+
+## Referencees
 
 1. http://stackoverflow.com/questions/59895
 2. https://stackoverflow.com/questions/9901210
