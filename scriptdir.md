@@ -1,13 +1,13 @@
 ``` sh
 if [ -n "$BASH_VERSION" ]; then
     # http://stackoverflow.com/questions/59895
-    scriptpath="$(unset CDPATH && cd -- "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
+    scriptdir="$(unset CDPATH && cd -- "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 elif [ -n "$ZSH_VERSION" ]; then
     # https://stackoverflow.com/questions/9901210
-    scriptpath="${${(%):-%x}:A:h}"
+    scriptdir="${${(%):-%x}:A:h}"
 else
     # https://stackoverflow.com/questions/29832037
-    scriptpath=$(unset CDPATH && cd -- "$(dirname -- "$0")" && pwd -P)
+    scriptdir=$(unset CDPATH && cd -- "$(dirname -- "$0")" && pwd -P)
 fi
 ```
 
@@ -17,7 +17,7 @@ The exact function for POSIX is too complex. Refer the answer in https://stackov
 
 I collected ideas from various answers and modified the original snippets suggested in the Stackoverflow threads.
 
-- `scriptpath`: it shoud be in lower case letters
+- `scriptdir`: it shoud be in lower case letters
 - `CDPATH=`: to not use `CDPATH` [1], [3]
 - `unset CDPATH`: similar to `CDPATH=` but it seems more reliable in some implementations
 - `\cd`(?): to ignore the alias even if `cd` is aliased
